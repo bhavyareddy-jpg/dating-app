@@ -5,6 +5,7 @@ from models.calls import Call
 from pydantic import BaseModel
 from pydantic import BaseModel
 from schemas.calls import CallCreate, CallResponse
+from services import calls 
 
 
 router = APIRouter(prefix="/recent-calls", tags=["Calls"])

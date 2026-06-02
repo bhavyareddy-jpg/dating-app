@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 from database import get_db
 from schemas.contact import ContactCreate, ContactResponse
 from models.contact import Contact
+from services import contact
 
 router = APIRouter(prefix="/contact", tags=["Contact"])
 

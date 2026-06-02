@@ -1,4 +1,5 @@
 from fastapi import APIRouter
+from services import faq
 
 router = APIRouter(prefix="/faqs", tags=["FAQs"])
 

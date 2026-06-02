@@ -1,5 +1,6 @@
 from fastapi import APIRouter
 from schemas.rating import RatingCreate
+from services import rating 
 
 router = APIRouter(prefix="/rate-us", tags=["Rate Us"])
 

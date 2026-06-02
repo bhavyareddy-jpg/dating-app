@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 from database import SessionLocal
 from models.wallet import Wallet
 from schemas.wallet import AddBalanceRequest
+from services import wallet 
 
 router = APIRouter(prefix="/wallet", tags=["Wallet"])
 

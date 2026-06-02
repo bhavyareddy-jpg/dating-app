@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 from database import SessionLocal
 from models.chats import Chat
 from schemas.chats import ChatCreate, ChatResponse
+from services import chats
 
 
 router = APIRouter(prefix="/recent-chats", tags=["Recent Chats"])
