@@ -7,7 +7,7 @@ class Wallet(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     balance = Column(Float, default=0.0)
-
+    
 class Wallet(Base):
     __tablename__ = "wallet"
 
