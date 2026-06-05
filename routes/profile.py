@@ -1,20 +1,38 @@
 from fastapi import APIRouter
-from services import profile
+from schemas.profile import EditProfile, ProfileImageSelect
 
-router = APIRouter()
+router = APIRouter(
+    prefix="/profile",
+    tags=["Profile"]
+)
 
-@router.get("/profile")
+@router.get("/")
 def get_profile():
-    return {"message": "User Profile"}
-from pydantic import BaseModel
-from fastapi import APIRouter
-from schemas.profile import EditProfile
+    return {
+        "message": "Profile fetched successfully"
+    }
+@router.get("/images")
+def get_profile_images():
+    return {
+        "message": "Profile images fetched"
+    }
 
-router = APIRouter(prefix="/profile", tags=["Profile"])
+@router.post("/select-image")
+def select_image(data: ProfileImageSelect):
+    return {
+        "message": "Profile image selected",
+        "selected_image_id": data.image_id
+    }
 
+@router.get("/selected-image")
+def get_selected_image():
+    return {
+        "message": "Selected image"
+    }
 @router.put("/edit")
 def edit_profile(data: EditProfile):
     return {
-        "message": "Profile updated successfully",
-        "data": data
+        
+        "data": data,
+        "message": "Profile updated successfully"
     }

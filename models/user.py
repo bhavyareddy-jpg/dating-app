@@ -9,3 +9,6 @@ class User(Base):
     email = Column(String(100),unique=True)
     phone = Column(String(20))
     password = Column(String(255))
+from sqlalchemy import Column, Integer, String
+
+profile_image = Column(String)
